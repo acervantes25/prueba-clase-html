@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h1>Ejemplo getElementById</h1>
+
+    <button id="btn">Mostrar hora y fecha</button>
+
+    <p id="demo"></p>
+    <script>
+        // Seleccionamos los elementos
+        const boton = document.getElementById("btn");
+        const demo = document.getElementById("demo");
+
+        // Agregamos el evento con addEventListener
+        boton.addEventListener("click", () => {
+            demo.innerHTML = Date();
+        });
+    </script>
+</body>
+
+</html>
